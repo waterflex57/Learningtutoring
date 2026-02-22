@@ -1,0 +1,162 @@
+.leaderboard-page {
+  min-height: 100vh;
+}
+
+.user-rank-card {
+  background-color: var(--bg-secondary);
+  border-radius: 16px;
+  padding: 2rem;
+  margin: 2rem 0;
+  border: 2px solid var(--theme-color);
+  box-shadow: 0 4px 16px var(--shadow);
+}
+
+.user-rank-card h2 {
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+}
+
+.user-rank-info {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.rank-display {
+  flex: 1;
+  min-width: 200px;
+}
+
+.rank-tier {
+  font-size: 2.5rem;
+  font-weight: bold;
+  display: block;
+}
+
+.rank-details {
+  flex: 2;
+}
+
+.rank-details p {
+  margin: 0.5rem 0;
+  color: var(--text-primary);
+  font-size: 1.1rem;
+}
+
+.rank-details strong {
+  color: var(--theme-color);
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 24px;
+  background-color: var(--bg-primary);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-top: 1rem;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--theme-color), var(--theme-color)aa);
+  transition: width 0.3s ease;
+  border-radius: 12px;
+}
+
+.leaderboard-table {
+  background-color: var(--bg-secondary);
+  border-radius: 16px;
+  padding: 2rem;
+  margin-top: 2rem;
+  overflow-x: auto;
+}
+
+.leaderboard-table h2 {
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+}
+
+.no-entries {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-secondary);
+  font-size: 1.2rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background-color: var(--bg-primary);
+}
+
+th {
+  padding: 1rem;
+  text-align: left;
+  color: var(--text-primary);
+  font-weight: 600;
+  border-bottom: 2px solid var(--border-color);
+}
+
+td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+tr:hover {
+  background-color: var(--bg-primary);
+}
+
+tr.current-user {
+  background-color: var(--theme-color);
+  color: white;
+}
+
+tr.current-user td {
+  color: white;
+  font-weight: bold;
+}
+
+.rank-position {
+  font-size: 1.5rem;
+  text-align: center;
+  font-weight: bold;
+}
+
+.username {
+  font-weight: 500;
+}
+
+.rank-badge {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.points {
+  font-weight: 600;
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .user-rank-info {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .rank-tier {
+    font-size: 2rem;
+  }
+  
+  table {
+    font-size: 0.9rem;
+  }
+  
+  th, td {
+    padding: 0.5rem;
+  }
+}

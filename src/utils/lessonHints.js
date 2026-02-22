@@ -1,0 +1,85 @@
+// Hints for lessons based on subject and lesson ID
+const lessonHints = {
+  math: {
+    1: "Remember: Variables are letters that represent unknown numbers. In x + 5 = 10, x represents the number that, when added to 5, equals 10.",
+    2: "To solve x + 5 = 10, subtract 5 from both sides. Whatever you do to one side, do to the other!",
+    3: "Linear equations form straight lines when graphed. The slope tells you how steep the line is.",
+    4: "When solving systems, you can substitute one equation into the other, or add/subtract equations to eliminate a variable.",
+    5: "Inequalities work like equations, but when you multiply or divide by a negative number, flip the inequality sign!",
+    6: "Remember: x² × x³ = x⁵ (add the exponents when multiplying same base). x⁴ ÷ x² = x² (subtract exponents when dividing).",
+    7: "When adding polynomials, combine like terms (terms with the same variable and exponent).",
+    8: "The quadratic formula is x = (-b ± √(b² - 4ac)) / 2a. This works for any quadratic equation!",
+    9: "The discriminant (b² - 4ac) tells you about the solutions: positive = 2 real solutions, zero = 1 solution, negative = no real solutions.",
+    10: "When dividing rational expressions, multiply by the reciprocal (flip the second fraction).",
+    11: "Remember: √(a × b) = √a × √b. You can simplify radicals by factoring out perfect squares.",
+    12: "Area of a rectangle = length × width. Perimeter = 2(length + width).",
+    13: "SSS, SAS, ASA, and AAS are the four ways to prove triangles are congruent.",
+    14: "Circumference = 2πr or πd. Area = πr². Remember π ≈ 3.14.",
+    15: "Volume of a cylinder = πr²h. Volume of a sphere = (4/3)πr³.",
+    16: "Distance formula: √[(x₂-x₁)² + (y₂-y₁)²]. Midpoint: ((x₁+x₂)/2, (y₁+y₂)/2).",
+    17: "Translations slide, rotations turn, reflections flip. The shape stays the same size.",
+    18: "SOH-CAH-TOA: Sin = Opposite/Hypotenuse, Cos = Adjacent/Hypotenuse, Tan = Opposite/Adjacent.",
+    19: "On the unit circle, remember key angles: 0° = 0, 30° = π/6, 45° = π/4, 60° = π/3, 90° = π/2.",
+    20: "Mean = average (sum divided by count). Median = middle value. Mode = most frequent value.",
+    21: "A function has one output for each input. If x maps to two different y values, it's not a function.",
+    22: "Logarithms are the inverse of exponents. log_b(a) = c means b^c = a."
+  },
+  reading: {
+    1: "The main idea is what the entire passage is mostly about. It's the big picture, not just one detail.",
+    2: "Active reading means engaging with the text - ask questions, make predictions, and summarize as you go.",
+    3: "Topic sentences usually appear at the beginning of paragraphs and state the main point of that paragraph.",
+    4: "Supporting details provide evidence, examples, facts, or explanations that back up the main idea.",
+    5: "When making inferences, look for clues in the text and combine them with what you already know.",
+    6: "Context clues are hints around an unknown word that help you figure out its meaning.",
+    7: "A dictionary gives you definitions, pronunciation, word origin, and sometimes example sentences.",
+    8: "Synonyms are words with similar meanings. Antonyms are words with opposite meanings.",
+    9: "The author's purpose could be to inform, persuade, entertain, or describe. Look for clues in the tone and content.",
+    10: "Sequence words like 'first', 'next', 'then', 'finally' help you understand the order of events.",
+    11: "Cause and effect relationships show why something happened (cause) and what resulted (effect).",
+    12: "Compare means finding similarities. Contrast means finding differences.",
+    13: "Character traits are the qualities that make a character who they are - brave, kind, curious, etc.",
+    14: "Setting includes both time and place. It affects the mood and influences the story.",
+    15: "The plot has five parts: exposition, rising action, climax, falling action, and resolution.",
+    16: "Theme is the message or lesson the author wants readers to learn from the story.",
+    17: "Symbolism is when something represents a deeper meaning - a dove might symbolize peace.",
+    18: "Foreshadowing gives hints about what will happen later in the story.",
+    19: "Primary sources are firsthand accounts (diaries, letters, interviews). Secondary sources analyze or interpret primary sources.",
+    20: "Fact vs. opinion: Facts can be proven true or false. Opinions express beliefs or feelings.",
+    21: "The thesis statement is the main argument or point of an essay, usually found in the introduction.",
+    22: "Transitions help connect ideas between sentences and paragraphs smoothly.",
+    23: "When evaluating sources, check: credibility, accuracy, relevance, and date.",
+    24: "Persuasive techniques include: emotional appeal, logical reasoning, credible evidence, and addressing counterarguments."
+  },
+  science: {
+    1: "The scientific method is: Question → Hypothesis → Experiment → Analyze → Conclusion. Always start with observation!",
+    2: "A hypothesis is an educated guess that can be tested. It's not a random guess!",
+    3: "The independent variable is what you change. The dependent variable is what you measure. Everything else stays constant.",
+    4: "Atoms are made of protons (positive), neutrons (neutral), and electrons (negative). Protons and neutrons are in the nucleus.",
+    5: "The periodic table organizes elements by atomic number (number of protons). Elements in the same column have similar properties.",
+    6: "Covalent bonds share electrons. Ionic bonds transfer electrons (one atom gives, one receives).",
+    7: "Photosynthesis converts light energy into chemical energy. Plants make glucose (sugar) from CO₂ and H₂O.",
+    8: "Cellular respiration breaks down glucose to release energy. It's the opposite of photosynthesis.",
+    9: "Chemical reactions involve breaking and forming bonds. The number of atoms stays the same (conservation of mass).",
+    10: "Balance equations by adjusting coefficients (numbers in front), not subscripts (numbers after elements).",
+    11: "Kinetic energy is energy of motion. Potential energy is stored energy. They can convert to each other.",
+    12: "Waves transfer energy, not matter. Frequency and wavelength are inversely related - higher frequency = shorter wavelength.",
+    13: "Speed = distance ÷ time. Acceleration = change in velocity ÷ time. Force = mass × acceleration.",
+    14: "Newton's 1st Law: Objects at rest stay at rest unless acted upon. Newton's 2nd Law: F = ma.",
+    15: "Gravity pulls objects together. On Earth, acceleration due to gravity is about 9.8 m/s² downward.",
+    16: "Mass is the amount of matter (same everywhere). Weight is the force of gravity on that mass (changes with location).",
+    17: "Solids have fixed shape and volume. Liquids have fixed volume but take container's shape. Gases fill their container.",
+    18: "Acids have pH < 7, bases have pH > 7, neutral = 7. Lower pH = more acidic, higher pH = more basic.",
+    19: "Energy can change forms but can't be created or destroyed (conservation of energy).",
+    20: "Heat flows from hot to cold. Temperature measures average kinetic energy of particles.",
+    21: "Rocks form through three processes: igneous (cooling magma), sedimentary (compressed sediments), metamorphic (heat/pressure).",
+    22: "Weather is short-term conditions (today's temperature, rain). Climate is long-term patterns (average over years).",
+    23: "Planets orbit the sun due to gravity. Closer planets orbit faster. The solar system is held together by the sun's gravity.",
+    24: "Ecosystems include living (biotic) and non-living (abiotic) components. They interact and depend on each other."
+  }
+}
+
+export function getLessonHint(subject, lessonId) {
+  const subjectHints = lessonHints[subject] || {}
+  return subjectHints[lessonId] || "Think carefully about what you've learned in this lesson. Review the key concepts and try applying them to solve the problem."
+}
+

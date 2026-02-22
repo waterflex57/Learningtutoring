@@ -1,0 +1,270 @@
+.games-page {
+  min-height: 100vh;
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.game-card {
+  background-color: var(--bg-secondary);
+  border-radius: 16px;
+  padding: 2.5rem;
+  text-align: center;
+  cursor: pointer;
+  border: 2px solid var(--border-color);
+  transition: all 0.3s ease;
+}
+
+.game-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--theme-color);
+  box-shadow: 0 8px 24px var(--shadow);
+}
+
+.game-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.game-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+}
+
+.game-card p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.game-card.lesson-game {
+  border: 2px solid #10b981;
+  background: linear-gradient(135deg, var(--bg-secondary), rgba(16, 185, 129, 0.1));
+}
+
+.game-card.lesson-game:hover {
+  border-color: #10b981;
+  box-shadow: 0 8px 24px rgba(16, 185, 129, 0.3);
+}
+
+.lesson-badge {
+  display: inline-block;
+  background: #10b981;
+  color: white;
+  padding: 0.4rem 0.8rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  margin-top: 0.5rem;
+}
+
+.game-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.game-stats {
+  display: flex;
+  gap: 2rem;
+}
+
+.stat {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+}
+
+.stat strong {
+  color: var(--theme-color);
+  font-size: 1.4rem;
+}
+
+.game-content {
+  background-color: var(--bg-secondary);
+  border-radius: 16px;
+  padding: 2rem;
+  margin-top: 1rem;
+}
+
+.math-game {
+  text-align: center;
+}
+
+.math-game h2 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  color: var(--text-primary);
+}
+
+.math-input {
+  padding: 1rem;
+  font-size: 2rem;
+  border-radius: 8px;
+  border: 2px solid var(--border-color);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  width: 200px;
+  text-align: center;
+  margin-right: 1rem;
+}
+
+.word-builder-game {
+  text-align: center;
+}
+
+.current-letter-display {
+  margin-bottom: 2rem;
+}
+
+.big-letter {
+  font-size: 5rem;
+  color: var(--theme-color);
+  font-weight: bold;
+}
+
+.word-builder-controls {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.current-word {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background-color: var(--bg-primary);
+  border-radius: 8px;
+}
+
+.word-list {
+  margin-top: 2rem;
+}
+
+.words {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: var(--bg-primary);
+  border-radius: 8px;
+  min-height: 100px;
+}
+
+.elements-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.element-card {
+  aspect-ratio: 1;
+  background-color: var(--bg-primary);
+  border: 2px solid var(--border-color);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+  text-align: center;
+  padding: 0.5rem;
+}
+
+.element-card:hover:not(.flipped):not(.matched) {
+  border-color: var(--theme-color);
+  transform: scale(1.05);
+}
+
+.element-card.flipped,
+.element-card.matched {
+  background-color: var(--theme-color);
+  color: white;
+  border-color: var(--theme-color);
+}
+
+.element-card.matched {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.card-back {
+  font-size: 3rem;
+  color: var(--text-secondary);
+}
+
+.element-symbol {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+.element-name {
+  font-size: 0.75rem;
+}
+
+.game-over {
+  text-align: center;
+  padding: 2rem;
+  background-color: var(--bg-secondary);
+  border-radius: 16px;
+  margin-top: 2rem;
+}
+
+.rank-up-notification {
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.1), rgba(255, 20, 147, 0.1));
+  border: 3px solid;
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  text-align: center;
+  animation: rankUpPulse 0.5s ease;
+}
+
+.rank-up-notification h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.8rem;
+}
+
+.points-notification {
+  background-color: var(--bg-secondary);
+  border: 2px solid var(--theme-color);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+@keyframes rankUpPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@media (max-width: 768px) {
+  .elements-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .math-game h2 {
+    font-size: 2rem;
+  }
+  
+  .big-letter {
+    font-size: 3rem;
+  }
+  
+  .game-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
