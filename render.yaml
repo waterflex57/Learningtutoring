@@ -2,7 +2,8 @@
 # Docs: https://render.com/docs/blueprint-spec
 
 services:
-  - type: static
+  - type: web
+    runtime: static
     name: learning-tutoring
     buildCommand: npm install && npm run build
     staticPublishPath: dist
