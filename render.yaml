@@ -1,0 +1,13 @@
+# Render Blueprint – deploy this repo from the dashboard or via "New > Blueprint"
+# Docs: https://render.com/docs/blueprint-spec
+
+services:
+  - type: static
+    name: learning-tutoring
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    # SPA routing: rewrite all paths to index.html (add in Dashboard > Redirects/Rewrites if needed)
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

@@ -32,6 +32,27 @@ A comprehensive learning platform for Math, Reading, and Science with interactiv
   - Math: Interactive graph explorer
   - Science: Pendulum and projectile motion simulations
 
+## Deploy on Render
+
+1. **Connect the repo**
+   - Go to [Render Dashboard](https://dashboard.render.com) → **New** → **Static Site**.
+   - Connect your GitHub account and select the `waterflex57/Learningtutoring` repo (or use **Blueprint** and point to the repo; it will read `render.yaml`).
+
+2. **If creating the site manually**, use:
+   - **Build Command:** `npm install && npm run build`
+   - **Publish Directory:** `dist`
+   - **Branch:** `main`
+
+3. **SPA routing (React Router)**  
+   After the first deploy, open the site → **Redirects/Rewrites** and add:
+   - **Type:** Rewrite  
+   - **Source:** `/*`  
+   - **Destination:** `/index.html`  
+
+   (If you use the repo’s `render.yaml` Blueprint, this rewrite is already defined there.)
+
+4. Click **Create Static Site**. Render will build and deploy; future pushes to `main` will auto-deploy.
+
 ## Technology Stack
 
 - React 18
